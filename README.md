@@ -1,4 +1,3 @@
-[Uploading README.md…]()
 # BloomWatch 🌊
 
 **Spatiotemporal deep learning for next-month chlorophyll-a forecasting in the Southern Ocean**
